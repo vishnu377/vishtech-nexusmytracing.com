@@ -1,0 +1,127 @@
+<!-- Routes & Sites Management -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routes & Sites</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <!-- Page Header -->
+            <header class="page-header">
+                <a href="profile.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                <h3>Routes & Sites</h3>
+            </header>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                
+                <!-- Tab Navigation -->
+                <div class="tab-nav">
+                    <div class="tab-item active" onclick="showTab('sites')">Sites</div>
+                    <div class="tab-item" onclick="showTab('routes')">Assigned Routes</div>
+                </div>
+
+                <!-- Tab Content Container -->
+                <div class="tab-content-container">
+                    
+                    <!-- Sites Tab Content -->
+                    <div id="sites-content" class="tab-content active">
+                        <div class="item-list">
+                            <div class="list-item">
+                                <div class="icon-wrapper icon-geofence"><i class="fas fa-building"></i></div>
+                                <div class="item-info">
+                                    <h4>Corporate HQ</h4>
+                                    <p>123 Business Bay, Downtown</p>
+                                </div>
+                                <i class="fas fa-chevron-right"></i>
+                            </div>
+                            <div class="list-item">
+                                <div class="icon-wrapper" style="background-color: #f39c12;"><i class="fas fa-warehouse"></i></div>
+                                <div class="item-info">
+                                    <h4>Main Warehouse</h4>
+                                    <p>456 Industrial Area</p>
+                                </div>
+                                <i class="fas fa-chevron-right"></i>
+                            </div>
+                            <div class="list-item">
+                                <div class="icon-wrapper" style="background-color: #1abc9c;"><i class="fas fa-map-pin"></i></div>
+                                <div class="item-info">
+                                    <h4>Client ABC Office</h4>
+                                    <p>789 Tech Park</p>
+                                </div>
+                                <i class="fas fa-chevron-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Routes Tab Content -->
+                    <div id="routes-content" class="tab-content">
+                        <div class="employee-list">
+                            <div class="employee-item">
+                                <img src="assets/images/user-avatar-1.jpg" alt="Avatar">
+                                <div class="employee-info">
+                                    <h4>John Doe's Route</h4>
+                                    <p>5 Stops | 25 KM | In Progress</p>
+                                </div>
+                                <i class="fas fa-chevron-right"></i>
+                            </div>
+                            <div class="employee-item">
+                                <img src="assets/images/user-avatar-2.jpg" alt="Avatar">
+                                <div class="employee-info">
+                                    <h4>Jane Smith's Route</h4>
+                                    <p>3 Stops | 18 KM | Completed</p>
+                                </div>
+                                <i class="fas fa-chevron-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+
+            <!-- Floating Action Button -->
+            <a href="#" class="fab">
+                <i class="fas fa-plus"></i>
+            </a>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Simple JavaScript for Tab functionality -->
+    <script>
+        function showTab(tabName) {
+            // Get all tab content and hide them
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Get all tab items and remove active class
+            const tabItems = document.querySelectorAll('.tab-item');
+            tabItems.forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Show the selected tab content and set the tab item to active
+            document.getElementById(tabName + '-content').classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>

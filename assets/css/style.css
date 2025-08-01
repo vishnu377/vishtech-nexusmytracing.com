@@ -1,0 +1,818 @@
+/* Style for NexusTrack */
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- CSS Variables for Easy Theming --- */
+:root {
+    --primary-color: #6a11cb;
+    --secondary-color: #2575fc;
+    --gradient-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    --background-light: #f4f7fc;
+    --card-bg: #ffffff;
+    --text-dark: #333;
+    --text-light: #666;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+}
+
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #e9eef7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+/* --- Mobile Frame Simulation --- */
+.mobile-frame {
+    width: 390px;
+    height: 844px;
+    background: var(--card-bg);
+    border-radius: 40px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.screen {
+    flex-grow: 1;
+    background: var(--background-light);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    position: relative;
+}
+
+/* --- Reusable Components --- */
+.page-header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: var(--card-bg);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.page-header .back-arrow {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 15px;
+}
+.page-header h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.main-content {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+}
+
+/* --- Login Page --- */
+.login-screen {
+    background: var(--gradient-bg);
+    justify-content: center;
+    padding: 30px;
+}
+.login-container h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.login-container p {
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    margin-bottom: 40px;
+}
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+.input-group input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: none;
+    border-radius: var(--border-radius);
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+}
+.input-group input::placeholder { color: rgba(255, 255, 255, 0.7); }
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+}
+.btn-primary {
+    width: 100%;
+    padding: 16px;
+    background: white;
+    color: var(--primary-color);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* --- Bottom Navigation --- */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+    background: var(--card-bg);
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #a0a0a0;
+}
+.nav-item i { font-size: 22px; }
+.nav-item span { font-size: 11px; margin-top: 5px; }
+.nav-item.active {
+    color: var(--secondary-color);
+}
+
+/* --- Dashboard --- */
+.dashboard-header {
+    padding: 30px 20px;
+    background: var(--gradient-bg);
+    color: white;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.dashboard-header h1 { font-size: 28px; }
+.dashboard-header p { color: rgba(255, 255, 255, 0.8); }
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.stat-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 15px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+.stat-card i {
+    font-size: 24px;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+.stat-card h4 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+.stat-card p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+/* --- Employee List --- */
+.employee-list .employee-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: var(--text-dark);
+}
+.employee-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+.employee-info { flex-grow: 1; }
+.employee-info h4 { font-size: 16px; font-weight: 600; }
+.employee-info p { font-size: 14px; color: var(--text-light); }
+.employee-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.status-active { background: #e0f8e9; color: #1d9a4d; }
+.status-idle { background: #fff4e0; color: #f5a623; }
+.status-offline { background: #f2f2f2; color: #888; }
+
+
+/* --- Employee Profile --- */
+.profile-header {
+    text-align: center;
+    padding: 30px 20px;
+}
+.profile-header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: var(--shadow);
+    margin-bottom: 10px;
+}
+.profile-header h2 { font-size: 22px; }
+.profile-header p { color: var(--text-light); }
+
+.details-list .detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+.detail-item span:first-child { color: var(--text-light); }
+.detail-item span:last-child { font-weight: 500; }
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+.btn-secondary {
+    padding: 15px;
+    background: #e9effc;
+    color: var(--secondary-color);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* --- Map View --- */
+.map-container {
+    flex-grow: 1;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+.map-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- Generic List (for routes, geofences, reports) --- */
+.item-list .list-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+}
+.list-item .icon-wrapper {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    background: var(--gradient-bg);
+    color: white;
+    font-size: 20px;
+}
+.list-item .item-info { flex-grow: 1; }
+.list-item .item-info h4 { font-size: 16px; }
+.list-item .item-info p { font-size: 14px; color: var(--text-light); }
+.list-item .fas.fa-chevron-right { color: #ccc; }
+
+
+
+
+
+
+/* --- Add this to your style.css file --- */
+
+/* For a prominent "Create New" button */
+.btn-gradient {
+    width: 100%;
+    padding: 16px;
+    background: var(--gradient-bg);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+.btn-gradient i {
+    margin-right: 8px;
+}
+.btn-gradient:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* A subtle heading for lists */
+.list-heading {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+/* --- Add this to your style.css file --- */
+
+/* --- Map View Enhancements --- */
+.map-view-container {
+    flex-grow: 1;
+    position: relative; /* This is crucial for positioning overlays */
+    background: #eee;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9; /* Make the map slightly less prominent than markers */
+}
+
+/* Styles for each employee marker on the map */
+.employee-map-marker {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.employee-map-marker:hover {
+    transform: scale(1.1); /* Nice hover effect */
+}
+
+.employee-map-marker .avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 3px solid var(--card-bg); /* White border to stand out */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.employee-map-marker .name-tag {
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 6px;
+    white-space: nowrap; /* Prevents name from wrapping */
+}
+
+/* Status dot on the avatar */
+.employee-map-marker .status-dot {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+.dot-active { background-color: #2ecc71; } /* Green for Active */
+.dot-idle { background-color: #f1c40f; }   /* Yellow for Idle */
+.dot-offline { background-color: #95a5a6; } /* Grey for Offline */
+
+
+/* Floating Summary Panel at the bottom */
+.map-summary-panel {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 15px 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10; /* Ensures it's on top of the map */
+}
+
+.map-summary-panel .summary-text h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.map-summary-panel .summary-text p {
+    margin: 0;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.map-summary-panel .filter-btn {
+    background: var(--gradient-bg);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+.filter-btn i {
+    margin-right: 5px;
+}
+
+/* --- Add this to your style.css file --- */
+
+/* --- Notifications Page --- */
+.notifications-list {
+    padding: 0; /* Remove padding from main-content for full-width list items */
+}
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    text-decoration: none;
+    color: var(--text-dark);
+    position: relative;
+    background-color: var(--card-bg);
+}
+
+/* Style for unread notifications */
+.notification-item.unread {
+    background-color: #f4f7fc; /* A slightly different background for unread */
+}
+
+.notification-item.unread::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+}
+
+.notification-item .icon-wrapper {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    color: white;
+    font-size: 18px;
+}
+
+/* Different colors for different notification types */
+.icon-geofence { background-color: #3498db; } /* Blue for Geofence */
+.icon-task { background-color: #9b59b6; }    /* Purple for Task */
+.icon-battery { background-color: #f1c40f; } /* Yellow for Warning */
+.icon-report { background-color: #2ecc71; }  /* Green for Report */
+
+.notification-content {
+    flex-grow: 1;
+}
+.notification-content p {
+    margin: 0;
+    line-height: 1.4;
+    font-size: 15px;
+}
+.notification-content p strong {
+    font-weight: 600;
+}
+.notification-content .timestamp {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 4px;
+}
+
+.page-header .action-btn {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+
+
+/* --- Add this to your style.css file --- */
+
+/* --- Profile Page Enhancements --- */
+.profile-main-card {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+}
+
+.profile-main-card .avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.profile-main-card .profile-info h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.profile-main-card .profile-info p {
+    font-size: 14px;
+    color: var(--text-light);
+    margin: 0;
+}
+
+/* Settings List styling */
+.settings-group {
+    margin-bottom: 25px;
+}
+
+.settings-group .list-heading {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-light);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.settings-group .list-item {
+    padding: 15px; /* Slightly less padding for a tighter list */
+    margin-bottom: 10px; /* Space between items */
+}
+
+/* Logout Button */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: #fceeee; /* Light red background */
+    color: #e74c3c; /* Red text */
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.logout-btn i {
+    margin-right: 10px;
+}
+
+
+
+/* --- Add this to your style.css file --- */
+
+/* --- Reports Page Styles --- */
+.report-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eef2f9; /* A slightly different background for filters */
+    padding: 12px 15px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+.report-filters p {
+    margin: 0;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+.report-filters .date-range {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+.report-filters i {
+    color: var(--text-light);
+}
+
+.report-summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.summary-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+.summary-item i {
+    font-size: 24px;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+.summary-item h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+.summary-item p {
+    margin: 0;
+    color: var(--text-light);
+    font-size: 13px;
+    white-space: nowrap; /* Prevent text wrapping */
+}
+
+/* Specific style for download button in a list */
+.list-item .download-btn {
+    padding: 8px 12px;
+    background-color: #e9effc;
+    color: var(--secondary-color);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+
+
+/* --- Add this to your style.css file --- */
+
+/* --- Routes & Sites Page Styles --- */
+
+/* Tab Navigation */
+.tab-nav {
+    display: flex;
+    background-color: #e9effc;
+    border-radius: var(--border-radius);
+    padding: 5px;
+    margin-bottom: 20px;
+}
+.tab-item {
+    flex: 1;
+    padding: 12px 10px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-light);
+    cursor: pointer;
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+.tab-item.active {
+    background-color: var(--card-bg);
+    color: var(--primary-color);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* Tab Content */
+.tab-content {
+    display: none; /* Hidden by default, shown with JS */
+}
+.tab-content.active {
+    display: block; /* Show the active tab's content */
+}
+
+
+/* Floating Action Button (FAB) for creating new items */
+.fab {
+    position: absolute;
+    bottom: 90px; /* Positioned above the bottom nav */
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: var(--gradient-bg);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 100;
+    transition: transform 0.2s ease;
+}
+.fab:hover {
+    transform: scale(1.05);
+}
+
+/* --- Add this to your style.css file --- */
+
+/* --- Multi-Step Form Styles --- */
+.step-indicator {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ccc;
+    flex: 1;
+}
+.step .step-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    margin-bottom: 5px;
+    border: 2px solid #eee;
+}
+.step .step-label {
+    font-size: 12px;
+    font-weight: 500;
+}
+.step.active .step-circle {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: white;
+}
+.step.active .step-label {
+    color: var(--secondary-color);
+}
+.step.completed .step-circle {
+    background-color: #2ecc71; /* Green for completed */
+    border-color: #2ecc71;
+    color: white;
+}
+.step.completed .step-label {
+    color: #2ecc71;
+}
+
+.selection-list .employee-item,
+.selection-list .list-item {
+    transition: all 0.2s ease;
+}
+/* Style for selected items */
+.selection-list .selected {
+    background-color: #e9effc;
+    box-shadow: 0 0 0 2px var(--secondary-color);
+}
+
+.page-footer {
+    padding: 20px;
+    background: var(--card-bg);
+    border-top: 1px solid #f0f0f0;
+}

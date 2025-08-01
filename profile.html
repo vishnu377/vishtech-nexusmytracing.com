@@ -1,0 +1,92 @@
+<!-- Admin/Manager's Own Profile -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <!-- Page Header -->
+            <header class="page-header">
+                <h3>My Profile</h3>
+            </header>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                
+                <!-- Admin/Manager Profile Card -->
+                <div class="profile-main-card">
+                    <img src="assets/images/user-avatar-1.jpg" alt="Admin Avatar" class="avatar">
+                    <div class="profile-info">
+                        <h4>Admin User</h4>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+
+                <!-- Management Section -->
+                <div class="settings-group">
+                    <h4 class="list-heading">Management</h4>
+                    <div class="item-list">
+                        <a href="geofences.html" class="list-item">
+                            <div class="icon-wrapper icon-geofence"><i class="fas fa-draw-polygon"></i></div>
+                            <div class="item-info"><h4>Manage Geofences</h4></div>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <a href="routes-sites.html" class="list-item">
+                            <div class="icon-wrapper" style="background-color: #e67e22;"><i class="fas fa-route"></i></div>
+                            <div class="item-info"><h4>Routes & Sites</h4></div>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <a href="reports.html" class="list-item">
+                            <div class="icon-wrapper icon-report"><i class="fas fa-chart-pie"></i></div>
+                            <div class="item-info"><h4>Reports & Analytics</h4></div>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- App Settings Section -->
+                <div class="settings-group">
+                    <h4 class="list-heading">Settings</h4>
+                    <div class="item-list">
+                        <a href="notifications.html" class="list-item">
+                            <div class="icon-wrapper icon-task"><i class="fas fa-bell"></i></div>
+                            <div class="item-info"><h4>Notification Settings</h4></div>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <a href="#" class="list-item">
+                            <div class="icon-wrapper" style="background-color: #34495e;"><i class="fas fa-shield-alt"></i></div>
+                            <div class="item-info"><h4>Account & Security</h4></div>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Logout Button -->
+                <a href="index.html" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+
+            </main>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+</body>
+</html>

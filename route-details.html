@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Route Details</title>
+    <!-- Head content here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <header class="page-header">
+                <a href="routes-sites.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                <h3>John Doe's Route</h3>
+            </header>
+
+            <!-- Mini Map View -->
+            <div class="map-view-container" style="height: 250px;">
+                <img src="assets/images/map-placeholder.png" alt="Route Map" class="map-placeholder">
+                <!-- Markers for stops can be added here -->
+                 <div class="employee-map-marker" style="top: 20%; left: 30%;"><div class="name-tag">Stop 1</div></div>
+                 <div class="employee-map-marker" style="top: 50%; left: 60%;"><div class="name-tag">Stop 2</div></div>
+            </div>
+
+            <main class="main-content">
+                <!-- Route Info Card -->
+                <div class="card" style="margin-top: -50px; z-index: 10; position: relative;">
+                    <div class="employee-item" style="padding:0; box-shadow: none;">
+                        <img src="assets/images/user-avatar-1.jpg" alt="Avatar">
+                        <div class="employee-info">
+                            <h4>John Doe</h4>
+                            <p>Status: <span style="color: #1d9a4d; font-weight:600;">In Progress</span></p>
+                        </div>
+                    </div>
+                    <div class="details-list" style="margin-top: 10px;">
+                        <div class="detail-item"><span>Total Distance</span><span>25 KM</span></div>
+                        <div class="detail-item"><span>Stops</span><span>5</span></div>
+                    </div>
+                </div>
+
+                <!-- Stops List -->
+                <h4 class="list-heading">Stops on this route</h4>
+                <div class="item-list">
+                    <div class="list-item">
+                        <div class="icon-wrapper icon-report"><i class="fas fa-check-circle"></i></div>
+                        <div class="item-info"><h4>Corporate HQ</h4><p>Completed at 10:15 AM</p></div>
+                    </div>
+                    <div class="list-item">
+                        <div class="icon-wrapper icon-task"><i class="fas fa-arrow-alt-circle-right"></i></div>
+                        <div class="item-info"><h4>Client ABC Office</h4><p>Current Stop</p></div>
+                    </div>
+                    <div class="list-item" style="opacity: 0.7;">
+                        <div class="icon-wrapper" style="background: #ccc;"><i class="far fa-circle"></i></div>
+                        <div class="item-info"><h4>Main Warehouse</h4><p>Pending</p></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!-- Employee List Screen -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employees</title>
+    <!-- Head content -->
+       <!-- Login Screen -->
+ <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <header class="page-header">
+                <a href="dashboard.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                <h3>All Employees</h3>
+            </header>
+            <main class="main-content employee-list">
+                <a href="employee-profile.html" class="employee-item">
+                    <img src="assets/images/user-avatar-1.jpg" alt="Avatar">
+                    <div class="employee-info">
+                        <h4>John Doe</h4>
+                        <p>On-route to Site A</p>
+                    </div>
+                    <div class="employee-status status-active">Active</div>
+                </a>
+                <a href="employee-profile.html" class="employee-item">
+                    <img src="assets/images/user-avatar-2.jpg" alt="Avatar">
+                    <div class="employee-info">
+                        <h4>Jane Smith</h4>
+                        <p>Idle at Warehouse</p>
+                    </div>
+                    <div class="employee-status status-idle">Idle</div>
+                </a>
+                <a href="employee-profile.html" class="employee-item">
+                    <img src="assets/images/user-avatar-3.jpg" alt="Avatar">
+                    <div class="employee-info">
+                        <h4>Robert Brown</h4>
+                        <p>Last seen 8h ago</p>
+                    </div>
+                    <div class="employee-status status-offline">Offline</div>
+                </a>
+            </main>
+            <nav class="bottom-nav">
+                <!-- Navigation code from dashboard.html, with 'Employees' as active -->
+                 <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item active"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+</body>
+</html>

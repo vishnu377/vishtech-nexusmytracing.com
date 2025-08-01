@@ -1,0 +1,94 @@
+<!-- Geofence Management -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Geofences</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <!-- Page Header -->
+            <header class="page-header">
+                <a href="dashboard.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                <h3>Manage Geofences</h3>
+            </header>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                
+                <!-- Create New Geofence Button -->
+                <a href="#" class="btn-gradient">
+                    <i class="fas fa-plus-circle"></i> Create New Geofence
+                </a>
+
+                <!-- List of Existing Geofences -->
+                <h4 class="list-heading">Active Fences (3)</h4>
+                <div class="item-list">
+                    <!-- Geofence Item 1 -->
+                    <a href="#" class="list-item">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-draw-polygon"></i>
+                        </div>
+                        <div class="item-info">
+                            <h4>Main Office</h4>
+                            <p>Status: Active | 15 Employees Assigned</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+
+                    <!-- Geofence Item 2 -->
+                    <a href="#" class="list-item">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <div class="item-info">
+                            <h4>Downtown Warehouse</h4>
+                            <p>Status: Active | 8 Employees Assigned</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+
+                    <!-- Geofence Item 3 -->
+                    <a href="#" class="list-item">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="item-info">
+                            <h4>Client ABC Site</h4>
+                            <p>Status: Active | 4 Employees Assigned</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                    
+                    <!-- Geofence Item 4 (Inactive example) -->
+                    <a href="#" class="list-item" style="opacity: 0.6;">
+                        <div class="icon-wrapper" style="background: #ccc;">
+                            <i class="fas fa-vector-square"></i>
+                        </div>
+                        <div class="item-info">
+                            <h4>Old Project Site</h4>
+                            <p>Status: Inactive</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+            </main>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!-- Notification Center -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <!-- Page Header with an action -->
+            <header class="page-header" style="justify-content: space-between;">
+                <div style="display: flex; align-items: center;">
+                    <a href="dashboard.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                    <h3>Notifications</h3>
+                </div>
+                <div class="action-btn">Mark all as read</div>
+            </header>
+
+            <!-- Main Content with Notifications List -->
+            <main class="main-content notifications-list">
+                
+                <!-- Notification Item 1 (Unread) -->
+                <a href="#" class="notification-item unread">
+                    <div class="icon-wrapper icon-geofence">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="notification-content">
+                        <p><strong>John Doe</strong> has entered the <strong>Main Office</strong> geofence.</p>
+                        <div class="timestamp">5 minutes ago</div>
+                    </div>
+                </a>
+
+                <!-- Notification Item 2 (Unread) -->
+                <a href="#" class="notification-item unread">
+                    <div class="icon-wrapper icon-task">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="notification-content">
+                        <p>A new task <strong>"Visit Client ABC"</strong> has been assigned to <strong>Jane Smith</strong>.</p>
+                        <div class="timestamp">1 hour ago</div>
+                    </div>
+                </a>
+
+                <!-- Notification Item 3 (Read) -->
+                <a href="#" class="notification-item">
+                    <div class="icon-wrapper icon-battery">
+                        <i class="fas fa-battery-quarter"></i>
+                    </div>
+                    <div class="notification-content">
+                        <p><strong>Robert Brown's</strong> device battery is low (15%).</p>
+                        <div class="timestamp">3 hours ago</div>
+                    </div>
+                </a>
+
+                <!-- Notification Item 4 (Read) -->
+                <a href="#" class="notification-item">
+                    <div class="icon-wrapper icon-geofence">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </div>
+                    <div class="notification-content">
+                        <p><strong>John Doe</strong> has exited the <strong>Main Office</strong> geofence.</p>
+                        <div class="timestamp">Yesterday</div>
+                    </div>
+                </a>
+                
+                 <!-- Notification Item 5 (Read) -->
+                <a href="#" class="notification-item">
+                    <div class="icon-wrapper icon-report">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="notification-content">
+                        <p>The <strong>Weekly Performance Report</strong> is ready to view.</p>
+                        <div class="timestamp">Yesterday</div>
+                    </div>
+                </a>
+
+            </main>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+</body>
+</html>

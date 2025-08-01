@@ -1,0 +1,80 @@
+<!-- Live Map Tracking -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Map View</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <div class="screen">
+            <!-- Page Header -->
+            <header class="page-header">
+                <a href="dashboard.html" class="back-arrow"><i class="fas fa-arrow-left"></i></a>
+                <h3>Live Map View</h3>
+            </header>
+
+            <!-- Map Container -->
+            <main class="map-view-container">
+                <!-- A high-quality placeholder image for the map -->
+                <img src="assets/images/map-placeholder.png" alt="Live Map" class="map-placeholder">
+                
+                <!-- Employee Marker 1 (Active) -->
+                <div class="employee-map-marker" style="top: 25%; left: 45%;">
+                    <div class="avatar-wrapper">
+                        <img src="assets/images/user-avatar-1.jpg" alt="Avatar" class="avatar">
+                        <span class="status-dot dot-active"></span>
+                    </div>
+                    <div class="name-tag">John Doe</div>
+                </div>
+
+                <!-- Employee Marker 2 (Idle) -->
+                <div class="employee-map-marker" style="top: 40%; left: 20%;">
+                    <div class="avatar-wrapper">
+                        <img src="assets/images/user-avatar-2.jpg" alt="Avatar" class="avatar">
+                        <span class="status-dot dot-idle"></span>
+                    </div>
+                    <div class="name-tag">Jane Smith</div>
+                </div>
+
+                <!-- Employee Marker 3 (Active) -->
+                <div class="employee-map-marker" style="top: 60%; left: 70%;">
+                    <div class="avatar-wrapper">
+                        <img src="assets/images/user-avatar-3.jpg" alt="Avatar" class="avatar">
+                        <span class="status-dot dot-active"></span>
+                    </div>
+                    <div class="name-tag">Robert Brown</div>
+                </div>
+
+                <!-- Floating Summary Panel -->
+                <div class="map-summary-panel">
+                    <div class="summary-text">
+                        <h4>Tracking 42 Employees</h4>
+                        <p>35 Active, 7 Idle</p>
+                    </div>
+                    <a href="#" class="filter-btn">
+                        <i class="fas fa-filter"></i>
+                        <span>Filter</span>
+                    </a>
+                </div>
+
+            </main>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="employees.html" class="nav-item"><i class="fas fa-users"></i><span>Employees</span></a>
+                <a href="map-view.html" class="nav-item active"><i class="fas fa-map-marker-alt"></i><span>Map</span></a>
+                <a href="profile.html" class="nav-item"><i class="fas fa-user"></i><span>Profile</span></a>
+            </nav>
+        </div>
+    </div>
+</body>
+</html>
